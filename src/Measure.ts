@@ -176,6 +176,12 @@ export interface ManifestExpansion {
   title?: string;
 }
 
+export interface DraftValueSetOverride {
+  oid: string;
+  url: string;
+  name: string;
+}
+
 export interface TestCaseConfiguration {
   id?: string;
   sdeIncluded?: boolean;
