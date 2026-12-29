@@ -2,6 +2,7 @@ export * from "./Measure";
 export * from "./Population";
 export * from "./MeasureScoring";
 export * from "./Model";
+export * from "./ModelCapabilityStatement";
 export * from "./TestCase";
 export * from "./CqlLibrary";
 export * from "./GroupScoring";
